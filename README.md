@@ -23,7 +23,7 @@ An Excel-based retail analytics project to analyze grocery sales, profit, produc
 - Region-wise and City-wise Sales
 
 ## Dashboard Preview
-![Supermart Grocery Sales Dashboard Preview](./screenshots/dashboard-preview.webp)
+![Supermart Grocery Sales Dashboard](./dashboard-preview.webp)
 
 Open the **supermart dashboard** worksheet in the Excel workbook to view the interactive dashboard.
 
